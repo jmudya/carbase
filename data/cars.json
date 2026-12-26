@@ -135,7 +135,7 @@
       "battery_type": "NCA",
       "m": "Model 3 Long Range Premium",
       "dr": "RWD",
-      "p": 28900,
+      "p": 27800,
       "imgs": [
         "/uploads/5yj3e1ea3sf940674-mv8whjc8-1.jpg",
         "/uploads/5yj3e1ea3sf940674-mv8whjc8-2.jpg",
@@ -158,7 +158,7 @@
       "title": "Rebuilt",
       "y": 2025,
       "vin": "5YJ3E1EA3SF940674",
-      "mi": 19000,
+      "mi": 22000,
       "tr": "",
       "carfax": "/uploads/5yj3e1ea3sf940674-mwdv89an-7.pdf"
     },
@@ -183,7 +183,7 @@
         "/uploads/5yj3e1eb5mf975115-mv8xjfyp-8.jpg"
       ],
       "t": "EV",
-      "sold": false,
+      "sold": true,
       "fuel": "Electric",
       "title": "Clean",
       "y": 2021,
@@ -201,7 +201,7 @@
       "hp": 400,
       "m": "F-150 XLT 4X4 Ecoboost",
       "dr": "4x4",
-      "p": 24500,
+      "p": 22500,
       "imgs": [
         "/uploads/1ftfw1e80nfa45585-mvjywdxo-1.jpg",
         "/uploads/1ftfw1e80nfa45585-mvjywdxo-2.jpg",
@@ -227,7 +227,7 @@
       "y": 2022,
       "vin": "1FTFW1E80NFA45585",
       "warranty": true,
-      "mi": 70700,
+      "mi": 73700,
       "tr": "Automatic",
       "carfax": "/uploads/1ftfw1e80nfa45585-mwdvi6xo-11.pdf"
     },
