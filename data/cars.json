@@ -1,6 +1,26 @@
 {
   "cars": [
     {
+      "y": 2025,
+      "title": "Rebuilt",
+      "imgs": [
+        "/uploads/2026-my4jeql3-1.jpg"
+      ],
+      "b": "Tesla ",
+      "m": "Model 3 Premium Long Range",
+      "vin": "5YJ3E1EA2SF031230",
+      "t": "EV",
+      "mi": 43000,
+      "p": 25500,
+      "fuel": "Electric",
+      "c": "Gray",
+      "battery_kwh": 77.8,
+      "battery_type": "NCA",
+      "dr": "RWD",
+      "hp": 295,
+      "carfax": "/uploads/5yj3e1ea2sf031230-my4jrpjy-2.pdf"
+    },
+    {
       "y": 2021,
       "title": "Clean",
       "imgs": [
