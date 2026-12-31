@@ -153,7 +153,7 @@
         "/uploads/5yj3e1ea3sf940674-mv8whjc8-14.jpg"
       ],
       "t": "Sedan",
-      "sold": false,
+      "sold": true,
       "fuel": "Electric",
       "title": "Rebuilt",
       "y": 2025,
